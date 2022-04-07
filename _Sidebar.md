@@ -1,0 +1,1 @@
+[Enunciado](https://github.com/REXDES/N1-IA-Projeto/wiki)
